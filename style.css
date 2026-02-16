@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(rgb(122, 74, 14), rgb(245, 62, 113), rgb(162, 27, 27));
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;     
+    flex-direction: column;
+}
+
+h1 {
+    margin-top: 40px; 
+    color: #000000;
+    font-family: sans-serif;
+    font-size: 50px;
+    text-shadow: 3px 3px 5px rgba(19, 17, 17, 0.7);
+}
+
+
+
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+    background: linear-gradient(rgb(122, 14, 14), rgb(161, 31, 68), rgb(161, 26, 96));
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 150px;
+}

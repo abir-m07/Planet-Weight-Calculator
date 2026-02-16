@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Planet Weight Calculator</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    
+        <h1>Planet Weight Calculator</h1>
+    <div class="container">
+      <label for="weight">Please enter a weight: </label>
+      <input type="number" id="weight" placeholder="Enter your weight on Earth (kg) : " min="0" />
+      <span>kg</span>
+        <br><br>
+        <label for ="planet">Select a planet: </label>
+      <select id="planet">
+        <option value="mercury" id="mercury">Mercury</option>
+        <option value="venus" id="venus">Venus</option>
+        <option value="mars" id="mars">Mars</option>
+        <option value="jupiter" id="jupiter">Jupiter</option>
+        <option value="saturn" id="saturn">Saturn</option>
+        <option value="uranus" id="uranus">Uranus</option>
+        <option value="neptune" id="neptune">Neptune</option>
+      </select>
+        <button id="calculateBtn">Calculate</button> 
+        <p id="result"></p>
+
+        
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
